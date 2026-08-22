@@ -27,7 +27,7 @@ export const profile = {
   photo: "/headshot.jpg",
   photoAlt: "Portrait of João Pedro Braz",
 
-  email: "joaobraz1204@gmail.com",
+  email: "dev@joaobraz.me",
   cv: "/joao_braz_en_cv.pdf",
 
   languages: [
@@ -39,7 +39,7 @@ export const profile = {
   platforms: [
     { label: "GitHub", handle: "@Joao-Braz12", href: "https://github.com/Joao-Braz12", icon: "github" },
     { label: "LinkedIn", handle: "in/joao-braz12", href: "https://www.linkedin.com/in/joao-braz12/", icon: "linkedin" },
-    { label: "Email", handle: "joaobraz1204@gmail.com", href: "mailto:joaobraz1204@gmail.com", icon: "mail" },
+    { label: "Email", handle: "dev@joaobraz.me", href: "mailto:dev@joaobraz.me", icon: "mail" },
     { label: "CV", handle: "PDF · English", href: "/joao_braz_en_cv.pdf", icon: "file" },
   ],
 } as const;

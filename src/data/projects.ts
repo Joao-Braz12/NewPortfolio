@@ -61,8 +61,7 @@ export const projects: Project[] = [
     description:
       "Reimplemented C's printf with no standard-library helpers — every format specifier handled by hand, with clean code and careful memory management.",
     stack: ["C"],
-    // TODO(João): confirm the real repo link and year.
-    repo: `${GH}/printf_f`,
+    repo: `${GH}/Printf-function-42-project`,
     status: "shipped",
     year: "2024",
   },
